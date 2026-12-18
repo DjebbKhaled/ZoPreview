@@ -1,8 +1,8 @@
-# ZoPreview (Zotero 10 Compatible)
+# Zotero Preview
 
 This is a modified version of the Zotero Preview plugin, updated to work seamlessly with **Zotero**.
 
-> ⚠️ This is **not the original plugin**. It is an adaptation to maintain compatibility with newer Zotero versions.
+> ⚠️ This is an adaptation to maintain compatibility with newer Zotero versions.
 
 ---
 
@@ -10,7 +10,7 @@ This is a modified version of the Zotero Preview plugin, updated to work seamles
 
 * 📄 Inline preview of attachments (PDF, EPUB, etc.)
 * ⚡ Fast and lightweight preview panel
-* 🔄 Fully adapted for **Zotero 10**
+* 🔄 Fully adapted for the latest version of **Zotero**
 * 🧩 Simple integration with existing Zotero workflows
 
 ---
@@ -36,7 +36,7 @@ This plugin adds a **Preview tab** in Zotero that displays a citation preview fo
 
 ## 🆕 What's New in This Version
 
-* ✅ Updated for full compatibility with **Zotero 10**
+* ✅ Updated for full compatibility with the latest version of **Zotero**
 * 🛠 Fixed deprecated APIs and UI changes
 * ⚙️ Improved stability and performance
 
@@ -47,17 +47,6 @@ This plugin adds a **Preview tab** in Zotero that displays a citation preview fo
 ⚠️ Note
 
 This project was created for educational purposes only.
-I am still a beginner in programming, and this modification was made as a learning exercise.
-
----
-
-## Credits
-
-This plugin is based on the original work by **Decartertod**:
-
-👉 [https://github.com/dcartertod/zotero-plugins](https://github.com/dcartertod/zotero-plugins)
-
-All credit for the original concept and implementation goes to the author.
 
 ---
 
