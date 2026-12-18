@@ -42,17 +42,3 @@ This plugin adds a **Preview tab** in Zotero that displays a citation preview fo
 
 ---
 
-📚 Educational Purpose
-
-⚠️ Note
-
-This project was created for educational purposes only.
-
----
-
-## ⚠️ Disclaimer
-
-* This is an **unofficial modification**.
-* It is not affiliated with or maintained by the original author.
-
----
